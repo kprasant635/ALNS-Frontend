@@ -1,0 +1,387 @@
+/* ────────────────────────────────────────────
+   PaymentSuccessPage.css
+   Theme: Dark forest green — matches app palette
+   ──────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --ps-green-dark:   #1a3d2e;
+  --ps-green-mid:    #1f4a37;
+  --ps-green-light:  #265c43;
+  --ps-green-pale:   #eef6f1;
+  --ps-green-accent: #c8e6d4;
+  --ps-white:        #ffffff;
+  --ps-text:         #1a3d2e;
+  --ps-muted:        #5a7a6a;
+  --ps-border:       #ddeee5;
+  --ps-bg:           #f0f5f2;
+  --ps-shadow:       rgba(26,61,46,0.14);
+}
+
+/* ── Page ── */
+.ps-page {
+  min-height: 100vh;
+  background: var(--ps-bg);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 48px 20px 60px;
+  font-family: 'DM Sans', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Soft background decoration */
+.ps-bg-circle {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+.ps-bg-circle--1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(26,61,46,0.07) 0%, transparent 70%);
+  top: -150px; left: -150px;
+}
+.ps-bg-circle--2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(38,92,67,0.06) 0%, transparent 70%);
+  bottom: -100px; right: -100px;
+}
+
+/* ── Card ── */
+.ps-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 960px;
+  background: var(--ps-white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 6px var(--ps-shadow),
+    0 20px 60px rgba(26,61,46,0.12);
+  animation: ps-fadeUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes ps-fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Header ── */
+.ps-header {
+  background: var(--ps-green-dark);
+  padding: 36px 36px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circles like reference image */
+.ps-header__deco {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.ps-header__deco--a {
+  width: 260px; height: 260px;
+  background: rgba(255,255,255,0.045);
+  top: -80px; right: -60px;
+}
+.ps-header__deco--b {
+  width: 160px; height: 160px;
+  background: rgba(255,255,255,0.035);
+  top: 20px; right: 80px;
+}
+
+.ps-header__inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Icon */
+.ps-icon-wrap {
+  flex-shrink: 0;
+  width: 80px; height: 80px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.ps-icon-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* Success badge */
+.ps-success-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(200,230,212,0.18);
+  border: 1px solid rgba(200,230,212,0.3);
+  color: #a8d5b8;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.ps-success-badge__dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px #4ade80;
+  animation: ps-pulse 2s ease infinite;
+}
+
+@keyframes ps-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.ps-title {
+  font-family: 'Merriweather', serif;
+  font-size: 26px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+.ps-subtitle {
+  font-size: 14px;
+  color: rgba(255,255,255,0.68);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.ps-highlight {
+  color: #a8d5b8;
+  font-weight: 600;
+}
+
+/* Application ID chip */
+.ps-app-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px;
+  padding: 8px 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.ps-app-id__label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+
+.ps-app-id__value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #c8e6d4;
+  font-family: 'DM Mono', 'Courier New', monospace;
+}
+
+/* ── Divider ── */
+.ps-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 36px;
+  margin: 28px 0 0;
+}
+
+.ps-divider::before,
+.ps-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--ps-border);
+}
+
+.ps-divider__label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ps-muted);
+  white-space: nowrap;
+}
+
+/* ── Table Section ── */
+.ps-table-section {
+  padding: 20px 36px 0;
+}
+
+.ps-table-wrap {
+  border: 1px solid var(--ps-border);
+  border-radius: 14px;
+  overflow: hidden;
+  overflow-x: auto;
+}
+
+.ps-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 720px;
+}
+
+.ps-table thead tr {
+  background: var(--ps-green-dark);
+}
+
+.ps-table thead th {
+  padding: 13px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+  white-space: nowrap;
+}
+
+.ps-table thead th:first-child { border-radius: 0; }
+
+.ps-table tbody tr {
+  border-bottom: 1px solid var(--ps-border);
+  transition: background 0.15s;
+}
+
+.ps-table tbody tr:last-child { border-bottom: none; }
+
+.ps-table tbody tr:nth-child(even) { background: #fafdfb; }
+
+.ps-table tbody tr:hover { background: var(--ps-green-pale); }
+
+.ps-table td {
+  padding: 13px 16px;
+  color: var(--ps-text);
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.ps-table__index {
+  font-weight: 700;
+  color: var(--ps-muted) !important;
+  font-size: 12px;
+  width: 36px;
+}
+
+/* Tags inside table */
+.ps-tag {
+  display: inline-block;
+  background: var(--ps-green-pale);
+  color: var(--ps-green-dark);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--ps-border);
+}
+
+.ps-tag--outline {
+  background: transparent;
+  border: 1.5px solid var(--ps-border);
+  color: var(--ps-muted);
+}
+
+/* Empty state */
+.ps-table__empty {
+  padding: 40px !important;
+}
+
+.ps-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--ps-muted);
+  font-size: 13px;
+}
+
+/* Table footer */
+.ps-table-footer {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--ps-muted);
+  font-weight: 500;
+  text-align: right;
+}
+
+/* ── Actions ── */
+.ps-actions {
+  padding: 28px 36px 36px;
+  display: flex;
+  justify-content: center;
+}
+
+.ps-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ps-green-dark);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 32px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 16px rgba(26,61,46,0.2);
+}
+
+.ps-download-btn:hover {
+  background: var(--ps-green-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(26,61,46,0.28);
+}
+
+.ps-download-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(26,61,46,0.15);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .ps-page { padding: 20px 12px 40px; }
+
+  .ps-header { padding: 24px 20px 20px; }
+
+  .ps-header__inner { flex-direction: column; align-items: flex-start; gap: 16px; }
+
+  .ps-icon-wrap { width: 60px; height: 60px; border-radius: 14px; }
+  .ps-icon-img  { width: 36px; height: 36px; }
+
+  .ps-title { font-size: 20px; }
+
+  .ps-divider,
+  .ps-table-section,
+  .ps-actions { padding-left: 20px; padding-right: 20px; }
+
+  .ps-download-btn { width: 100%; justify-content: center; }
+}

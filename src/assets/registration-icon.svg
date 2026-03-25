@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Outer glow ring -->
+  <circle cx="40" cy="40" r="38" fill="#01542E" fill-opacity="0.12"/>
+  <!-- Main circle -->
+  <circle cx="40" cy="40" r="32" fill="url(#paint_reg_grad)"/>
+  <!-- Document body -->
+  <rect x="22" y="18" width="28" height="36" rx="3.5" fill="white" fill-opacity="0.18"/>
+  <rect x="22" y="18" width="28" height="36" rx="3.5" stroke="white" stroke-width="1.5" stroke-opacity="0.65"/>
+  <!-- Folded corner -->
+  <path d="M42 18L50 26H42V18Z" fill="white" fill-opacity="0.35"/>
+  <path d="M42 18L50 26H42V18Z" stroke="white" stroke-width="1" stroke-opacity="0.5"/>
+  <!-- Lines on document -->
+  <line x1="27" y1="31" x2="45" y2="31" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
+  <line x1="27" y1="36.5" x2="43" y2="36.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
+  <line x1="27" y1="42" x2="38" y2="42" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Pencil icon -->
+  <g transform="translate(36, 42) rotate(-40)">
+    <rect x="0" y="-3" width="6" height="16" rx="1" fill="#C59C23"/>
+    <polygon points="0,-3 6,-3 3,-7" fill="#E8B84B"/>
+    <rect x="0" y="13" width="6" height="3" rx="0.5" fill="white" fill-opacity="0.6"/>
+    <line x1="0" y1="11" x2="6" y2="11" stroke="white" stroke-width="0.8" stroke-opacity="0.5"/>
+  </g>
+  <!-- Checkmark badge -->
+  <circle cx="56" cy="56" r="10" fill="url(#paint_check2_grad)"/>
+  <path d="M51 56.5L54.5 60L61 53" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <radialGradient id="paint_reg_grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(28 20) rotate(55) scale(54)">
+      <stop stop-color="#047841"/>
+      <stop offset="1" stop-color="#01542E"/>
+    </radialGradient>
+    <radialGradient id="paint_check2_grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(52 52) rotate(45) scale(14)">
+      <stop stop-color="#E8B84B"/>
+      <stop offset="1" stop-color="#C59C23"/>
+    </radialGradient>
+  </defs>
+</svg>

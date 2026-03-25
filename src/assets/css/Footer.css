@@ -1,0 +1,74 @@
+/* ═══════════════════════════════════════════
+   Footer — matches ILRMS dark footer design
+   ═══════════════════════════════════════════ */
+
+.footer {
+  background-color: #3c3f52;   /* dark blue-grey from screenshot */
+  padding: 18px 40px;
+  margin-top: auto;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Left — copyright text */
+.footer__copy {
+  color: #d0d3e0;
+  font-size: 13.5px;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Right — NIC credit + logo */
+.footer__nic {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer__nic-text {
+  color: #d0d3e0;
+  font-size: 13.5px;
+  font-family: "Segoe UI", sans-serif;
+  white-space: nowrap;
+}
+
+.footer__nic-logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  /* NIC logo is black/dark — invert to show on dark bg */
+  /* filter: invert(1) brightness(1.1); */
+}
+
+/* ── Responsive ──────────────────────────── */
+@media (max-width: 640px) {
+  .footer {
+    padding: 14px 16px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer__copy,
+  .footer__nic-text {
+    font-size: 12px;
+  }
+
+  .footer__nic-logo {
+    height: 30px;
+  }
+}

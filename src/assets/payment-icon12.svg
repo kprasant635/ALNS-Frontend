@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="60" fill="#1a3d2e"/>
+
+  <!-- Decorative outer ring -->
+  <circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+  <!-- Shield shape -->
+  <path
+    d="M60 18 L88 30 L88 58 C88 76 75 90 60 96 C45 90 32 76 32 58 L32 30 Z"
+    fill="rgba(255,255,255,0.10)"
+    stroke="rgba(255,255,255,0.30)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner shield fill -->
+  <path
+    d="M60 24 L82 34.5 L82 57 C82 72 71 84 60 89 C49 84 38 72 38 57 L38 34.5 Z"
+    fill="rgba(255,255,255,0.07)"
+  />
+
+  <!-- Lock body -->
+  <rect x="46" y="58" width="28" height="22" rx="4.5" fill="white" opacity="0.92"/>
+
+  <!-- Lock shackle -->
+  <path
+    d="M50 58 L50 51 C50 44.4 70 44.4 70 51 L70 58"
+    stroke="white"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-opacity="0.92"
+    fill="none"
+  />
+
+  <!-- Keyhole circle -->
+  <circle cx="60" cy="67" r="4" fill="#1a3d2e"/>
+
+  <!-- Keyhole slot -->
+  <rect x="58.5" y="67" width="3" height="6" rx="1.5" fill="#1a3d2e"/>
+
+  <!-- Shine / gloss on shield -->
+  <path
+    d="M46 36 C50 34 56 33 60 33"
+    stroke="rgba(255,255,255,0.25)"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Green success glow ring at bottom -->
+  <circle cx="60" cy="60" r="57" stroke="rgba(34,197,94,0.12)" stroke-width="2"/>
+</svg>
